@@ -1,0 +1,16 @@
+# Native build
+.cache/
+.vagrant/
+build/
+build*/
+cache/
+compile_commands.json
+export/
+
+# Editors
+.kdev4/
+*.kdev4
+*.swp
+*.user
+.vs/
+.vscode/
